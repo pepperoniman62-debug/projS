@@ -64,7 +64,7 @@ def segment_words(image_path, output_folder="output"):
             word_count += 1
 
     cv2.imwrite(f"{output_folder}/_result_segmentation.jpg", img)
-    print(f"--- Результат улучшен! ---")
+    print(f"Результат получен!")
     print(f"Найдено слов: {word_count}")
     
     cv2.imshow('Final Result', cv2.resize(img, (0,0), fx=0.5, fy=0.5))
